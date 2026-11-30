@@ -10,7 +10,9 @@ Your camera stays on your Mac. No video, image, or posture data ever leaves the
 machine. The app makes two kinds of network request: a daily check for a newer
 version, which sends nothing about you, and anonymous usage stats, such as when
 setup finishes or how many reminders appeared in a day, tagged with a random ID
-that isn't tied to you. Both can be switched off from the menu.
+that isn't tied to you. Both can be switched off from the menu. If you turn on
+**Send crash reports**, which is off by default, errors are sent too, with no
+camera or posture data.
 
 `GOOD` means close to the comfortable upright reference you choose at setup. It
 is not a medical diagnosis, an ergonomic certification, or a claim that one
